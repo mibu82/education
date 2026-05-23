@@ -1,0 +1,84 @@
+/* LG Red brand color overrides */
+:root {
+  --md-primary-fg-color:        #a50034;
+  --md-primary-fg-color--light: #c9002b;
+  --md-primary-fg-color--dark:  #7a0026;
+  --md-accent-fg-color:         #a50034;
+}
+
+/* Header */
+.md-header {
+  background-color: #a50034;
+}
+
+/* Navigation tabs active */
+.md-tabs__link--active,
+.md-tabs__link:hover {
+  color: #ffffff;
+  opacity: 1;
+}
+
+/* Tier badge labels */
+.tier-1 {
+  background: #fde8ee;
+  border-left: 4px solid #a50034;
+  padding: 4px 10px;
+  border-radius: 0 4px 4px 0;
+  font-weight: bold;
+  color: #a50034;
+  display: inline-block;
+  margin-bottom: 0.5rem;
+}
+.tier-2 {
+  background: #fff8e1;
+  border-left: 4px solid #f9a825;
+  padding: 4px 10px;
+  border-radius: 0 4px 4px 0;
+  font-weight: bold;
+  color: #e65100;
+  display: inline-block;
+  margin-bottom: 0.5rem;
+}
+.tier-3 {
+  background: #e8f5e9;
+  border-left: 4px solid #388e3c;
+  padding: 4px 10px;
+  border-radius: 0 4px 4px 0;
+  font-weight: bold;
+  color: #1b5e20;
+  display: inline-block;
+  margin-bottom: 0.5rem;
+}
+
+/* Example reference boxes */
+.example-box {
+  border: 1px solid #1565c0;
+  border-left: 4px solid #1565c0;
+  border-radius: 4px;
+  padding: 1rem 1.2rem;
+  margin: 1rem 0;
+  background: #f0f7ff;
+}
+.example-box .example-title {
+  font-weight: bold;
+  color: #1565c0;
+  margin-bottom: 0.5rem;
+}
+
+/* Checklist items */
+.checklist li {
+  list-style: none;
+  padding-left: 1.5rem;
+  position: relative;
+}
+.checklist li::before {
+  content: "☐";
+  position: absolute;
+  left: 0;
+  color: #a50034;
+}
+
+/* Footer */
+.md-footer {
+  background-color: #1a1a1a;
+}
