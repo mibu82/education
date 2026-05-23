@@ -1,0 +1,102 @@
+site_name: 오픈소스 프로젝트 필수 문서 가이드
+site_description: 오픈소스 프로젝트 오너와 메인테이너를 위한 필수 문서 작성 파이프라인
+site_author: SW Developer Experience Team
+site_url: https://your-org.github.io/oss-docs-guide/
+
+repo_name: your-org/oss-docs-guide
+repo_url: https://github.com/your-org/oss-docs-guide
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: ko
+  logo: assets/logo.png
+  favicon: assets/favicon.png
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: 다크 모드로 전환
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: 라이트 모드로 전환
+  font:
+    text: Noto Sans KR
+    code: JetBrains Mono
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - toc.follow
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/your-org/oss-docs-guide
+  analytics:
+    provider: google
+    property: G-XXXXXXXXXX   # 선택사항: GA4 측정 ID로 교체
+
+plugins:
+  - search:
+      lang: ko
+  - glightbox
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      title: 목차
+
+nav:
+  - 홈: index.md
+  - Tier 1 — 공개 전 필수:
+    - 개요: tier1/overview.md
+    - README.md: tier1/readme.md
+    - LICENSE: tier1/license.md
+    - CONTRIBUTING.md: tier1/contributing.md
+    - CODE_OF_CONDUCT.md: tier1/code-of-conduct.md
+    - SECURITY.md: tier1/security.md
+  - Tier 2 — 공개 후 2주 내:
+    - 개요: tier2/overview.md
+    - CHANGELOG.md: tier2/changelog.md
+    - Issue 템플릿: tier2/issue-templates.md
+    - PR 템플릿: tier2/pr-template.md
+    - GOVERNANCE.md: tier2/governance.md
+    - SUPPORT.md: tier2/support.md
+  - Tier 3 — 성장 후 추가:
+    - 개요: tier3/overview.md
+  - 레퍼런스 비교: appendix/references.md
+  - 체크리스트: appendix/checklist.md
