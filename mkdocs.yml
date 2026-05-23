@@ -1,10 +1,10 @@
-site_name: 오픈소스 프로젝트 필수 문서 가이드
-site_description: 오픈소스 프로젝트 오너와 메인테이너를 위한 필수 문서 작성 파이프라인
-site_author: SW Developer Experience Team
-site_url: https://your-org.github.io/oss-docs-guide/
+site_name: 이동훈의 교육 자료 허브
+site_description: 개인 학습 노트, 대학생 자료, 사내 강의 자료를 한곳에 모은 교육 허브
+site_author: 이동훈 (mibu82)
+site_url: https://mibu82.github.io/education/
 
-repo_name: your-org/oss-docs-guide
-repo_url: https://github.com/your-org/oss-docs-guide
+repo_name: mibu82/education
+repo_url: https://github.com/mibu82/education
 edit_uri: edit/main/docs/
 
 theme:
@@ -48,7 +48,7 @@ extra_css:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/your-org/oss-docs-guide
+      link: https://github.com/mibu82/education
   analytics:
     provider: google
     property: G-XXXXXXXXXX   # 선택사항: GA4 측정 ID로 교체
@@ -82,21 +82,28 @@ markdown_extensions:
 
 nav:
   - 홈: index.md
-  - Tier 1 — 공개 전 필수:
-    - 개요: tier1/overview.md
-    - README.md: tier1/readme.md
-    - LICENSE: tier1/license.md
-    - CONTRIBUTING.md: tier1/contributing.md
-    - CODE_OF_CONDUCT.md: tier1/code-of-conduct.md
-    - SECURITY.md: tier1/security.md
-  - Tier 2 — 공개 후 2주 내:
-    - 개요: tier2/overview.md
-    - CHANGELOG.md: tier2/changelog.md
-    - Issue 템플릿: tier2/issue-templates.md
-    - PR 템플릿: tier2/pr-template.md
-    - GOVERNANCE.md: tier2/governance.md
-    - SUPPORT.md: tier2/support.md
-  - Tier 3 — 성장 후 추가:
-    - 개요: tier3/overview.md
-  - 레퍼런스 비교: appendix/references.md
-  - 체크리스트: appendix/checklist.md
+  - 개인 학습 노트:
+    - 소개: notes/index.md
+  - 대학생 자료:
+    - 소개: university/index.md
+  - 사내 강의:
+    - 소개: training/index.md
+  - 오픈소스 문서 가이드:
+    - Tier 1 — 공개 전 필수:
+      - 개요: tier1/overview.md
+      - README.md: tier1/readme.md
+      - LICENSE: tier1/license.md
+      - CONTRIBUTING.md: tier1/contributing.md
+      - CODE_OF_CONDUCT.md: tier1/code-of-conduct.md
+      - SECURITY.md: tier1/security.md
+    - Tier 2 — 공개 후 2주 내:
+      - 개요: tier2/overview.md
+      - CHANGELOG.md: tier2/changelog.md
+      - Issue 템플릿: tier2/issue-templates.md
+      - PR 템플릿: tier2/pr-template.md
+      - GOVERNANCE.md: tier2/governance.md
+      - SUPPORT.md: tier2/support.md
+    - Tier 3 — 성장 후 추가:
+      - 개요: tier3/overview.md
+    - 레퍼런스 비교: appendix/references.md
+    - 체크리스트: appendix/checklist.md
