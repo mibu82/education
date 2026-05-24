@@ -1,6 +1,6 @@
-site_name: 이동훈의 교육 자료 허브
-site_description: 개인 학습 노트, 대학생 자료, 사내 강의 자료를 한곳에 모은 교육 허브
-site_author: 이동훈 (mibu82)
+site_name: Hooniee's Learning House
+site_description: A personal learning hub — study notes, resources for students, and training materials
+site_author: Hooniee Lee (mibu82)
 site_url: https://mibu82.github.io/education/
 
 repo_name: mibu82/education
@@ -10,8 +10,8 @@ edit_uri: edit/main/docs/
 theme:
   name: material
   language: ko
-  logo: assets/logo.png
-  favicon: assets/favicon.png
+  icon:
+    logo: material/school
   palette:
     - scheme: default
       primary: custom

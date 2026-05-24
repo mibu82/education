@@ -1,77 +1,49 @@
-# 오픈소스 프로젝트 필수 문서 가이드
+# Hooniee's Learning House
 
-> **오픈소스 프로젝트 오너와 메인테이너를 위한 문서 작성 파이프라인**
-> 어떤 문서를, 언제, 어떻게 만들어야 하는지 — 실전 예시와 함께.
-
----
-
-## 왜 이 가이드가 필요한가
-
-저장소를 `public`으로 전환하는 순간 전 세계 누구나 해당 코드를 볼 수 있습니다.
-그러나 **문서가 없는 오픈소스는 존재하지 않는 것과 같습니다.**
-
-필수 문서가 미비하면 아래 문제가 즉시 발생합니다.
-
-| 없는 문서 | 발생하는 문제 |
-|---|---|
-| `README.md` | 방문자가 30초 안에 이탈 |
-| `LICENSE` | 법적으로 아무도 사용 불가 |
-| `CONTRIBUTING.md` | 품질 낮은 PR이 쏟아져 메인테이너 소진 |
-| `CODE_OF_CONDUCT.md` | 분쟁 시 대응 근거 없음 |
-| `SECURITY.md` | 취약점이 공개 이슈로 올라와 0-day 상황 |
+> 공부한 것을 기록하고, 나눌 수 있는 것을 모아두는 공간입니다.
 
 ---
 
-## 3단계 우선순위 체계
+## 무엇을 찾고 계신가요?
 
-<div class="tier-1">🔴 Tier 1 — 저장소 공개 전 필수 (5종)</div>
+<div class="grid cards" markdown>
 
-README · LICENSE · CONTRIBUTING · CODE_OF_CONDUCT · SECURITY
+-   :material-notebook-outline: **개인 학습 노트**
 
-<div class="tier-2">🟡 Tier 2 — 공개 후 1~2주 내 (5종)</div>
+    ---
 
-CHANGELOG · Issue 템플릿 · PR 템플릿 · GOVERNANCE · SUPPORT
+    공부하면서 정리한 기록들. 기술 스택별 노트, TIL, 읽은 자료 요약.
 
-<div class="tier-3">🟢 Tier 3 — 커뮤니티 성장 후 추가 (7종)</div>
+    [:octicons-arrow-right-24: 바로가기](notes/index.md)
 
-ROADMAP · ARCHITECTURE · MAINTAINERS · ADOPTERS · RFC/ · RELEASE · CODEOWNERS
+-   :material-school-outline: **대학생 자료**
 
----
+    ---
 
-## 빠른 시작
+    개발을 시작하는 대학생들에게 필요한 로드맵, 오픈소스 입문, 취업 준비 자료.
 
-=== "처음 공개하는 경우"
+    [:octicons-arrow-right-24: 바로가기](university/index.md)
 
-    1. [Tier 1 개요](tier1/overview.md)를 읽고 5개 문서 순서대로 작성
-    2. 저장소 공개
-    3. [체크리스트](appendix/checklist.md)로 최종 점검
+-   :material-presentation: **사내 강의**
 
-=== "이미 공개된 저장소"
+    ---
 
-    1. [체크리스트](appendix/checklist.md)로 현재 상태 점검
-    2. 빠진 Tier 1 문서부터 순서대로 보완
-    3. Tier 2 문서 추가
+    사내 강의에서 사용하는 자료를 시리즈별로 정리.
 
-=== "레퍼런스만 보고 싶은 경우"
+    [:octicons-arrow-right-24: 바로가기](training/index.md)
 
-    - [실전 레퍼런스 비교](appendix/references.md)로 이동
+-   :material-open-source-initiative: **오픈소스 문서 가이드**
 
----
+    ---
 
-## 레퍼런스 프로젝트
+    오픈소스 프로젝트 오너와 메인테이너를 위한 필수 문서 작성 파이프라인.
 
-이 가이드에서 분석한 실제 오픈소스 프로젝트:
+    [:octicons-arrow-right-24: 바로가기](tier1/overview.md)
 
-| 프로젝트 | Stars | 주요 배울 점 |
-|---|---|---|
-| [facebook/react](https://github.com/facebook/react) | 230k+ | README 가치 제안 명확성 |
-| [microsoft/vscode](https://github.com/microsoft/vscode) | 182k+ | CONTRIBUTING 채널 분리 |
-| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 115k+ | 대형 프로젝트 온보딩 체계 |
-| [curl/curl](https://github.com/curl/curl) | 37k+ | SECURITY 비공개 제보 채널 |
-| [django/django](https://github.com/django/django) | 82k+ | CODE_OF_CONDUCT 집행 절차 |
+</div>
 
 ---
 
-!!! info "이 가이드에 대해"
-    SW Developer Experience(DX) 팀이 오픈소스 프로젝트 운영 모범 사례를 기반으로 작성했습니다.
-    개선 제안은 이슈 또는 PR로 기여해 주세요.
+!!! info "About this site"
+    개인 학습 기록부터 강의 자료까지 — 배우고 나누는 것들을 한곳에 모았습니다.
+    GitHub: [mibu82/education](https://github.com/mibu82/education)

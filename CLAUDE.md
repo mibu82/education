@@ -2,7 +2,7 @@
 
 ## 프로젝트 개요
 
-**이동훈의 교육 자료 허브** — 개인 학습 노트, 대학생 대상 자료, 사내 강의 자료를 한곳에 모은 MkDocs Material 기반 교육 사이트.
+**Hooniee's Learning House** — 개인 학습 노트, 대학생 대상 자료, 사내 강의 자료를 한곳에 모은 MkDocs Material 기반 교육 사이트.
 
 - **라이브 사이트**: https://mibu82.github.io/education/
 - **저장소**: https://github.com/mibu82/education
