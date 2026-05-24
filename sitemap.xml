@@ -1,67 +1,79 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-         <loc>https://your-org.github.io/oss-docs-guide/</loc>
-         <lastmod>2026-05-23</lastmod>
+         <loc>https://mibu82.github.io/education/</loc>
+         <lastmod>2026-05-24</lastmod>
     </url>
     <url>
-         <loc>https://your-org.github.io/oss-docs-guide/appendix/checklist/</loc>
-         <lastmod>2026-05-23</lastmod>
+         <loc>https://mibu82.github.io/education/appendix/checklist/</loc>
+         <lastmod>2026-05-24</lastmod>
     </url>
     <url>
-         <loc>https://your-org.github.io/oss-docs-guide/appendix/references/</loc>
-         <lastmod>2026-05-23</lastmod>
+         <loc>https://mibu82.github.io/education/appendix/references/</loc>
+         <lastmod>2026-05-24</lastmod>
     </url>
     <url>
-         <loc>https://your-org.github.io/oss-docs-guide/tier1/code-of-conduct/</loc>
-         <lastmod>2026-05-23</lastmod>
+         <loc>https://mibu82.github.io/education/notes/</loc>
+         <lastmod>2026-05-24</lastmod>
     </url>
     <url>
-         <loc>https://your-org.github.io/oss-docs-guide/tier1/contributing/</loc>
-         <lastmod>2026-05-23</lastmod>
+         <loc>https://mibu82.github.io/education/tier1/code-of-conduct/</loc>
+         <lastmod>2026-05-24</lastmod>
     </url>
     <url>
-         <loc>https://your-org.github.io/oss-docs-guide/tier1/license/</loc>
-         <lastmod>2026-05-23</lastmod>
+         <loc>https://mibu82.github.io/education/tier1/contributing/</loc>
+         <lastmod>2026-05-24</lastmod>
     </url>
     <url>
-         <loc>https://your-org.github.io/oss-docs-guide/tier1/overview/</loc>
-         <lastmod>2026-05-23</lastmod>
+         <loc>https://mibu82.github.io/education/tier1/license/</loc>
+         <lastmod>2026-05-24</lastmod>
     </url>
     <url>
-         <loc>https://your-org.github.io/oss-docs-guide/tier1/readme/</loc>
-         <lastmod>2026-05-23</lastmod>
+         <loc>https://mibu82.github.io/education/tier1/overview/</loc>
+         <lastmod>2026-05-24</lastmod>
     </url>
     <url>
-         <loc>https://your-org.github.io/oss-docs-guide/tier1/security/</loc>
-         <lastmod>2026-05-23</lastmod>
+         <loc>https://mibu82.github.io/education/tier1/readme/</loc>
+         <lastmod>2026-05-24</lastmod>
     </url>
     <url>
-         <loc>https://your-org.github.io/oss-docs-guide/tier2/changelog/</loc>
-         <lastmod>2026-05-23</lastmod>
+         <loc>https://mibu82.github.io/education/tier1/security/</loc>
+         <lastmod>2026-05-24</lastmod>
     </url>
     <url>
-         <loc>https://your-org.github.io/oss-docs-guide/tier2/governance/</loc>
-         <lastmod>2026-05-23</lastmod>
+         <loc>https://mibu82.github.io/education/tier2/changelog/</loc>
+         <lastmod>2026-05-24</lastmod>
     </url>
     <url>
-         <loc>https://your-org.github.io/oss-docs-guide/tier2/issue-templates/</loc>
-         <lastmod>2026-05-23</lastmod>
+         <loc>https://mibu82.github.io/education/tier2/governance/</loc>
+         <lastmod>2026-05-24</lastmod>
     </url>
     <url>
-         <loc>https://your-org.github.io/oss-docs-guide/tier2/overview/</loc>
-         <lastmod>2026-05-23</lastmod>
+         <loc>https://mibu82.github.io/education/tier2/issue-templates/</loc>
+         <lastmod>2026-05-24</lastmod>
     </url>
     <url>
-         <loc>https://your-org.github.io/oss-docs-guide/tier2/pr-template/</loc>
-         <lastmod>2026-05-23</lastmod>
+         <loc>https://mibu82.github.io/education/tier2/overview/</loc>
+         <lastmod>2026-05-24</lastmod>
     </url>
     <url>
-         <loc>https://your-org.github.io/oss-docs-guide/tier2/support/</loc>
-         <lastmod>2026-05-23</lastmod>
+         <loc>https://mibu82.github.io/education/tier2/pr-template/</loc>
+         <lastmod>2026-05-24</lastmod>
     </url>
     <url>
-         <loc>https://your-org.github.io/oss-docs-guide/tier3/overview/</loc>
-         <lastmod>2026-05-23</lastmod>
+         <loc>https://mibu82.github.io/education/tier2/support/</loc>
+         <lastmod>2026-05-24</lastmod>
+    </url>
+    <url>
+         <loc>https://mibu82.github.io/education/tier3/overview/</loc>
+         <lastmod>2026-05-24</lastmod>
+    </url>
+    <url>
+         <loc>https://mibu82.github.io/education/training/</loc>
+         <lastmod>2026-05-24</lastmod>
+    </url>
+    <url>
+         <loc>https://mibu82.github.io/education/university/</loc>
+         <lastmod>2026-05-24</lastmod>
     </url>
 </urlset>
